@@ -2,13 +2,13 @@
 
 A bracelets-focused jewelry business seeking an online presence. The brand revolves around wearable accessories, likely targeting fashion-conscious consumers interested in personal style and adornment.
 
-Source: https://loomqueen-597d144f.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלי את הקסם שבצמידים — loomqueen🤍
 
-URL: https://loomqueen-597d144f.zappy5.app
+URL: https://example.com
 Description: ברוכה הבאה לעולם הצמידים והתכשיטים השיקיים של loomqueen🤍. גלי קולקציות אביזרי אופנה ייחודיות שמשדרגות כל הופעה. התחילי לחקור עכשיו והביעי את הסגנון האישי שלך.
 
 גלי את הקסם שבצמידים — loomqueen🤍
@@ -460,7 +460,7 @@ Description: ברוכה הבאה לעולם הצמידים והתכשיטים ה
 
 ## הסיפור מאחורי כל חרוז — loomqueen🤍
 
-URL: https://loomqueen-597d144f.zappy5.app/craftsmanship
+URL: https://example.com/craftsmanship
 Description: צללי לעולם האומנות הקפדנית של loomqueen🤍, שם כל צמיד נארג באהבה ובידיים מיומנות. גלי את התשוקה והדיוק שמאחורי תכשיטי אביזרי אופנה שהופכים כל רגע למיוחד.
 
 הסיפור מאחורי כל חרוז — loomqueen🤍
@@ -841,7 +841,7 @@ Description: צללי לעולם האומנות הקפדנית של loomqueen�
 
 ## המותג שנולד מהשראה — loomqueen🤍
 
-URL: https://loomqueen-597d144f.zappy5.app/about
+URL: https://example.com/about
 Description: הכירי את הסיפור של loomqueen🤍, מותג אביזרי אופנה שצמח מאהבה עזה לסגנון אישי. אנו יוצרים צמידים ואביזרים שמחברים בין טרנדים עכשוויים לנשיות מודרנית. הצטרפי למסע שלנו.
 
 המותג שנולד מהשראה — loomqueen🤍
@@ -1196,7 +1196,7 @@ Description: הכירי את הסיפור של loomqueen🤍, מותג אביז�
 
 ## דברי איתנו, מחכות לך — loomqueen🤍
 
-URL: https://loomqueen-597d144f.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש לך שאלה לגבי הצמיד המושלם או אביזר אופנה מנצנץ? צרי קשר עם צוות loomqueen🤍 עוד היום! אנחנו כאן כדי לעזור לך למצוא את התכשיט שיבטא את הנשמה שלך. נשמח לשמוע ממך.
 
 דברי איתנו, מחכות לך — loomqueen🤍
@@ -1604,7 +1604,7 @@ Description: יש לך שאלה לגבי הצמיד המושלם או אביזר
 
 ## מוצרים
 
-URL: https://loomqueen-597d144f.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - loomqueen🤍
 
 מוצרים - loomqueen🤍
@@ -1864,7 +1864,7 @@ Description: המוצרים שלנו - loomqueen🤍
 
 ## עגלת קניות
 
-URL: https://loomqueen-597d144f.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - loomqueen🤍
@@ -2100,7 +2100,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://loomqueen-597d144f.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - loomqueen🤍
@@ -2522,7 +2522,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://loomqueen-597d144f.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - loomqueen🤍
@@ -2765,7 +2765,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://loomqueen-597d144f.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - loomqueen🤍
@@ -3163,7 +3163,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://loomqueen-597d144f.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - loomqueen🤍
@@ -3423,7 +3423,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://loomqueen-597d144f.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - loomqueen🤍
@@ -3712,7 +3712,7 @@ loomqueen🤍 מחויבת לשביעות רצון לקוחותיה. מדיני�
 
 ## פרטי המוצר
 
-URL: https://loomqueen-597d144f.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - loomqueen🤍
 
 פרטי המוצר - loomqueen🤍
@@ -3950,7 +3950,7 @@ Description: פרטי המוצר - loomqueen🤍
 
 ## מוצרים
 
-URL: https://loomqueen-597d144f.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - loomqueen🤍
 
 מוצרים - loomqueen🤍
@@ -4212,7 +4212,7 @@ Description: מוצרים - loomqueen🤍
 
 ## מדיניות פרטיות
 
-URL: https://loomqueen-597d144f.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4493,7 +4493,7 @@ loomqueen🤍 ("החברה", "אנו", "שלנו") מחויבת להגן על פ
 
 ## הצהרת נגישות
 
-URL: https://loomqueen-597d144f.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4783,7 +4783,7 @@ loomqueen🤍 מחויבת להנגיש את השירותים לכלל הציב�
 
 ## תנאי שימוש
 
-URL: https://loomqueen-597d144f.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5092,7 +5092,7 @@ loomqueen🤍 מספקת Jewelry & Accessories דרך האתר. השירותים
 
 ## תודה שפניתם | loomqueen🤍
 
-URL: https://loomqueen-597d144f.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: loomqueen🤍 - תודה שפניתם | loomqueen🤍
 
 תודה שפניתם | loomqueen🤍
