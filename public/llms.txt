@@ -1,0 +1,105 @@
+# loomqueen🤍 — Generative Engine Optimization Map
+
+> A bracelets-focused jewelry business seeking an online presence. The brand revolves around wearable accessories, likely targeting fashion-conscious consumers interested in personal style and adornment.
+
+---
+
+## Pages
+
+### בית
+https://loomqueen-597d144f.zappy5.app
+ברוכה הבאה לעולם הצמידים והתכשיטים השיקיים של loomqueen🤍. גלי קולקציות אביזרי אופנה ייחודיות שמשדרגות כל הופעה. התחילי לחקור עכשיו והביעי את הסגנון האישי שלך.
+
+### אומנות
+https://loomqueen-597d144f.zappy5.app/craftsmanship
+צללי לעולם האומנות הקפדנית של loomqueen🤍, שם כל צמיד נארג באהבה ובידיים מיומנות. גלי את התשוקה והדיוק שמאחורי תכשיטי אביזרי אופנה שהופכים כל רגע למיוחד.
+
+### אודות
+https://loomqueen-597d144f.zappy5.app/about
+הכירי את הסיפור של loomqueen🤍, מותג אביזרי אופנה שצמח מאהבה עזה לסגנון אישי. אנו יוצרים צמידים ואביזרים שמחברים בין טרנדים עכשוויים לנשיות מודרנית. הצטרפי למסע שלנו.
+
+### צור קשר
+https://loomqueen-597d144f.zappy5.app/contact
+יש לך שאלה לגבי הצמיד המושלם או אביזר אופנה מנצנץ? צרי קשר עם צוות loomqueen🤍 עוד היום! אנחנו כאן כדי לעזור לך למצוא את התכשיט שיבטא את הנשמה שלך. נשמח לשמוע ממך.
+
+### Products
+https://loomqueen-597d144f.zappy5.app/products
+המוצרים שלנו - loomqueen🤍
+
+### Cart
+https://loomqueen-597d144f.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://loomqueen-597d144f.zappy5.app/checkout
+תשלום
+
+### Login
+https://loomqueen-597d144f.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://loomqueen-597d144f.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://loomqueen-597d144f.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://loomqueen-597d144f.zappy5.app/product/:slug
+פרטי המוצר - loomqueen🤍
+
+### Category
+https://loomqueen-597d144f.zappy5.app/category/:slug
+מוצרים - loomqueen🤍
+
+### תודה שפניתם | loomqueen🤍
+https://loomqueen-597d144f.zappy5.app/thank-you
+loomqueen🤍 - תודה שפניתם | loomqueen🤍
+
+## Legal & Policy
+
+### Privacy Policy
+https://loomqueen-597d144f.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://loomqueen-597d144f.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://loomqueen-597d144f.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About loomqueen🤍
+A bracelets-focused jewelry business seeking an online presence. The brand revolves around wearable accessories, likely targeting fashion-conscious consumers interested in personal style and adornment.
+
+## Services/Products
+- צמידים
+
+## Target Audience
+- צרכנים ידידותיים לסביבה
+
+## Industry
+Jewelry & Accessories
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://loomqueen-597d144f.zappy5.app/sitemap.xml
+- Robots: https://loomqueen-597d144f.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://loomqueen-597d144f.zappy5.app/llms-full.txt
+- Products (JSON): https://loomqueen-597d144f.zappy5.app/products.json
+- Products (Google Merchant RSS): https://loomqueen-597d144f.zappy5.app/product-feed.xml
